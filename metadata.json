@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Dial Hire Car",
+  "description": "Reliable Car Hire in Kokopo, East New Britain Province.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
